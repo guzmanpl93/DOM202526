@@ -1,0 +1,8 @@
+Comandos de Laravel
+
+./vendor/bin/sail down //Tira el servicio de ubuntu
+
+./vendor/bin/sail up -d //Inicia el servicio de Ubuntu, -d hace que funcione de fondo.
+
+./vendor/bin/sail artisan tinker //Contraseñas encriptadas rápidamente por laravel, mismo cypher
+	\___bcrypt(password)-> Encriptador
